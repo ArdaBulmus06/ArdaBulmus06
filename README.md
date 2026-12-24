@@ -12,7 +12,7 @@ Bu projelerin kaynak kodu **private**, ürünlerin kendisi herkese açık.
 
 | Proje | Açıklama | Teknolojiler | Durum |
 | --- | --- | --- | --- |
-| **Arnet** | Haftalık planlama, sohbet ve sesli/görüntülü görüşme platformu (ekip projesi) | ASP.NET Core 9, EF Core, SQL Server, SignalR, WebRTC | 🟢 [Canlıda](https://arnet.aremtree.com) · 🔒 Private |
+| **Arnet** | Haftalık planlama, sohbet ve sesli/görüntülü görüşme platformu (bireysel proje) | ASP.NET Core 9, EF Core, SQL Server, SignalR, WebRTC | 🟢 [Canlıda](https://arnet.aremtree.com) · 🔒 Private |
 | **Kara Dosya / Black File** | 50 davalık mobil dedektiflik oyunu | React, TypeScript, Capacitor, Firebase | 🟢 [App Store](https://apps.apple.com/tr/app/black-file-detective-game/id6833152561) · [Google Play](https://play.google.com/store/apps/details?id=com.aremtree.karadosya) · 🔒 Private |
 | **Scribble Brawl** | Çizdiğin karakterin fizik motoruyla dövüştüğü mobil oyun | React, TypeScript, Matter.js, Capacitor, Firebase | 🟢 [App Store](https://apps.apple.com/us/app/scribble-brawl/id6841070832) · 🔒 Private |
 | **Artiküle** | Üyeliksiz diksiyon çalışma uygulaması | React, TypeScript, Tailwind CSS | 🟢 [Canlıda](https://artikule.aremtree.com) · 🔒 Private |
