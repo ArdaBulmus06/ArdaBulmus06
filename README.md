@@ -25,6 +25,6 @@ Bu projelerin kaynak kodu **private**, ürünlerin kendisi herkese açık.
 
 - C++ Essentials 1, Cisco Networking Academy (Haziran 2026)
 - [Sorgularla Adım Adım SQL Veri Tabanı Programlama](https://ude.my/UC-52737ba0-8d11-4dc7-b46b-60e60cdd48ee), Udemy (Mayıs 2026)
-- 22. Genç AKADEMİ Katılımcı Sertifikası, Bilkent Üniversitesi Operational Research Kulübü (Aralık 2026)
+- 22\. Genç AKADEMİ Katılımcı Sertifikası, Bilkent Üniversitesi Operational Research Kulübü (Aralık 2026)
 
 **Diller:** Türkçe (ana dil), İngilizce (A2)
