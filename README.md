@@ -1,6 +1,10 @@
 # Merhaba, ben Arda Bulmuş 👋
 
-OSTİM Teknik Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim. .NET, React ve SQL Server ile web ve mobil ürünler geliştiriyorum.
+**C# / .NET Backend Geliştirici** · OSTİM Teknik Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisi
+
+C# ve ASP.NET Core ile backend, React ve TypeScript ile web ve mobil ürünler geliştiriyorum.
+
+**Backend:** C#, ASP.NET Core Web API, Entity Framework Core, ADO.NET, Identity, JWT, SignalR, MSSQL, MySQL
 
 ## Canlıdaki projeler
 
