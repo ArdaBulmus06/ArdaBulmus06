@@ -23,7 +23,7 @@ Bu projelerin kaynak kodu **private**, ürünlerin kendisi herkese açık.
 
 ## Deneyim
 
-**Aslanlar Petrol, Bilgi İşlem Stajyeri** (Eylül 2024 – Kasım 2025): Jira, B2B, M320 saha yönetimi, MSSQL, bilgisayar ve telefon desteği
+**Aslanlar Petrol, Bilgi İşlem Stajyeri** (Eylül 2024 – Kasım 2025): Logo Tiger 3 ERP ve Logo veritabanından veri çekme, MSSQL, Jira, B2B, M320 saha yönetimi, bilgisayar ve telefon desteği
 
 ## Sertifikalar
 
